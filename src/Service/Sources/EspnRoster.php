@@ -2,8 +2,8 @@
 
 namespace ErnestDefoe\Roster\Service\Sources;
 
-use ErnestDefoe\Roster\Service\Leagues\League;
 use ErnestDefoe\Roster\Service\Http\JsonFetcher;
+use ErnestDefoe\Roster\Service\Leagues\League;
 
 /**
  * ESPN's team, standings and roster endpoints, for every league this extension

@@ -3,9 +3,9 @@
 namespace ErnestDefoe\Roster\Service;
 
 use ErnestDefoe\Roster\Player;
+use ErnestDefoe\Roster\Service\Http\JsonFetcher;
 use ErnestDefoe\Roster\Service\Leagues\Leagues;
 use ErnestDefoe\Roster\Team;
-use ErnestDefoe\Roster\Service\Http\JsonFetcher;
 use Illuminate\Contracts\Cache\Repository as Cache;
 
 /**
