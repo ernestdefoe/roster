@@ -6,7 +6,7 @@
  * analysis; these declarations mirror its own.
  */
 
-namespace Ernestdefoe\PageBuilder\Block;
+namespace ErnestDefoe\PageBuilder\Block;
 
 use Flarum\User\User;
 
@@ -50,7 +50,7 @@ abstract class AbstractBlock implements BlockInterface
     }
 }
 
-namespace Ernestdefoe\PageBuilder\Extend;
+namespace ErnestDefoe\PageBuilder\Extend;
 
 use Flarum\Extend\ExtenderInterface;
 use Flarum\Extension\Extension;
@@ -58,7 +58,7 @@ use Illuminate\Contracts\Container\Container;
 
 class PageBuilderBlock implements ExtenderInterface
 {
-    /** @param class-string<\Ernestdefoe\PageBuilder\Block\BlockInterface> $blockClass */
+    /** @param class-string<\ErnestDefoe\PageBuilder\Block\BlockInterface> $blockClass */
     public function __construct(protected string $blockClass)
     {
     }

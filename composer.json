@@ -29,6 +29,9 @@
         "flarum/core": "^2.0",
         "guzzlehttp/guzzle": "^7.0"
     },
+    "conflict": {
+        "ernestdefoe/page-builder": "<3.18.2"
+    },
     "suggest": {
         "fof/sitemap": "Offers every team's roster page to search engines.",
         "ernestdefoe/waymark": "A breadcrumb trail on the roster pages.",

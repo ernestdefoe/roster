@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace ErnestDefoe\Roster\Block;
 
-use Ernestdefoe\PageBuilder\Block\AbstractBlock;
+use ErnestDefoe\PageBuilder\Block\AbstractBlock;
 use ErnestDefoe\Roster\Player;
 use ErnestDefoe\Roster\Team;
 use Flarum\Locale\TranslatorInterface;

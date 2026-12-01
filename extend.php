@@ -65,7 +65,7 @@ return [
      */
     (new Extend\Conditional())
         ->whenExtensionEnabled('ernestdefoe-page-builder', fn () => [
-            new \Ernestdefoe\PageBuilder\Extend\PageBuilderBlock(Block\CrestWallBlock::class),
+            new \ErnestDefoe\PageBuilder\Extend\PageBuilderBlock(Block\CrestWallBlock::class),
         ])
         /*
          * Every team's roster page offered to search engines, where fof/sitemap
